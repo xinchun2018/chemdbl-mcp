@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.chemdbl/lab-inventory",
+  "description": "Read-only MCP server for querying your laboratory chemical inventory (reagents, CAS numbers, remaining amounts, cabinet locations, expiry dates, and UN GHS hazards) from ChatGPT, Claude, and AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://chemdbl.com/mcp-lab-inventory",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chemdbl.com/mcp"
+    }
+  ]
+}
